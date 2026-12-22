@@ -1,110 +1,168 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Arapuca Games</title>
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Bootstrap icons-->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-        <link href="css/custom.css" rel="stylesheet" />
-    </head>
-    <body>
-        <!-- Responsive navbar-->
-        <!-- <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom">
-            <div class="container px-5">
-                <a class="navbar-brand" href="#!">
-                    <img class="logo" src="../img/logo.png" alt="Logo">
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#!">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#!">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#!">Contact</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#!">Services</a></li>
-                    </ul>
-                </div>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arapuca Games | Estúdio brasileiro de jogos para celular</title>
+<meta name="description" content="Conheça os jogos da Arapuca Games, um estúdio brasileiro de jogos para celular.">
+<meta name="theme-color" content="#12100c">
+<link rel="canonical" href="https://arapucagames.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://arapucagames.com.br/">
+<meta property="og:title" content="Arapuca Games">
+<meta property="og:description" content="Jogos brasileiros para celular. Baixe de graça.">
+<meta property="og:image" content="https://arapucagames.com.br/capa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<header class="barra">
+  <div class="centro">
+    <a href="/"><img src="/img/logo.webp" width="900" height="240" alt="Arapuca Games, página inicial"></a>
+    <nav aria-label="Principal">
+      <a href="#jogos">Jogos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="abertura">
+    <div class="centro">
+      <div>
+        <h1>Jogos para celular, feitos no Brasil</h1>
+        <p>Fáceis de começar, bons para uma pausa e gostosos de voltar no dia seguinte.</p>
+        <div class="acoes">
+          <a class="botao" data-play href="https://play.google.com/store/apps/details?id=com.arapucagames.bricksbreakerballbuster">Baixar Quebra Tijolos</a>
+          <a class="ligacao" href="#jogos">Conhecer os jogos</a>
+        </div>
+      </div>
+      <div class="faixas" aria-hidden="true">
+        <img src="/img/fogo.webp" width="560" height="1092" alt="">
+        <img src="/img/mar.webp" width="560" height="1092" alt="">
+        <img src="/img/cristal.webp" width="560" height="1092" alt="">
+        <img src="/img/galaxia.webp" width="560" height="1092" alt="">
+      </div>
+    </div>
+  </div>
+
+  <section id="jogos">
+    <div class="centro">
+      <h2 class="titulo">Nossos jogos</h2>
+
+      <!-- UM JOGO. Para adicionar outro, copie deste comentário até "FIM DO JOGO",
+           cole embaixo e troque cores, imagens, textos e o id do link da Play Store. -->
+      <article class="jogo" style="--cor-1:#5a48c8;--cor-2:#1a2468">
+        <div class="vitrine">
+          <img src="/img/cristal.webp" width="560" height="1092" alt="Blocos de cristal rachando sob uma aurora">
+          <img src="/img/fogo.webp" width="560" height="1092" alt="Bolinhas de fogo quebrando blocos ao pôr do sol">
+          <img src="/img/galaxia.webp" width="560" height="1092" alt="Bolinhas da galáxia ricocheteando no espaço">
+        </div>
+        <div>
+          <div class="nome">
+            <img src="/img/quebra-tijolos.webp" width="256" height="256" alt="">
+            <div>
+              <h3>Quebra Tijolos</h3>
+              <p>Buster BallZ</p>
             </div>
-        </nav> -->
-        <!-- Header-->
-        <header class="header bg-dark py-5">
-            <div class="container px-5">
-                <div class="row gx-5 justify-content-center">
-                    <div class="col-lg-6">
-                        <div class="text-center my-5">
-                            <!-- <h1 class="display-5 fw-bolder text-white mb-2">Present your business in a whole new way</h1>
-                            <p class="lead text-white-50 mb-4">Quickly design and customize responsive mobile-first sites with Bootstrap, the world’s most popular front-end open source toolkit!</p> -->
-                            <!-- <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
-                                <a class="btn btn-outline-light btn-lg px-4" href="#!">Learn More</a>
-                            </div> -->
-                        </div>
-                    </div>
-                </div>
+          </div>
+          <p>Mire, solte as bolinhas e quebre todos os tijolos antes que eles cheguem ao chão. Cada tijolo mostra quantos acertos faltam, e um bom ângulo faz toda a diferença.</p>
+          <dl class="dados">
+            <div><dt>Plataforma</dt><dd>Android</dd></div>
+            <div><dt>Preço</dt><dd>Grátis, com anúncios</dd></div>
+            <div><dt>Downloads</dt><dd>Mais de 5 mil</dd></div>
+          </dl>
+          <a class="botao" data-play href="https://play.google.com/store/apps/details?id=com.arapucagames.bricksbreakerballbuster">Baixar na Play Store</a>
+        </div>
+      </article>
+
+      <ul class="recursos">
+        <li>
+          <img src="/img/fases.webp" width="560" height="1092" loading="lazy" alt="Lista de fases com estrelas">
+          <div><h4>110 fases</h4><p>Até três estrelas em cada uma, e um modo infinito para bater recorde.</p></div>
+        </li>
+        <li>
+          <img src="/img/colecao.webp" width="560" height="1092" loading="lazy" alt="Loja com bolinhas para colecionar">
+          <div><h4>Seu visual</h4><p>Bolinhas, blocos e fundos para combinar com os diamantes ganhos no jogo.</p></div>
+        </li>
+        <li>
+          <img src="/img/missoes.webp" width="560" height="1092" loading="lazy" alt="Presente e missões do dia">
+          <div><h4>Novidade todo dia</h4><p>Presente, missões e um desafio com regra especial.</p></div>
+        </li>
+      </ul>
+      <!-- FIM DO JOGO -->
+
+      <!-- Jogo ainda não lançado: sem botão, com o aviso "Em breve". -->
+      <article class="jogo">
+        <img class="capa" src="/img/bubbles.webp" width="1200" height="900" loading="lazy" alt="Bubbles Adventure: dois heróis na floresta, cercados de bolhas coloridas">
+        <div>
+          <div class="nome">
+            <img src="/img/bubbles-icone.webp" width="256" height="256" loading="lazy" alt="">
+            <div>
+              <h3>Bubbles Adventure</h3>
+              <p>Ação e aventura</p>
             </div>
-        </header>
-        <section class=" border-bottom bg-dark-custom">
-            <div class="container px-5">
-                <div class="text-center mb-2">
-                    <img class="logo" src="./img/logo.png" alt="Logo">
-                </div>
-            </div>
-        </section>
-        <!-- <section class="bg-light py-2 border-bottom">
-            <div class="container px-5 my-2">
-                <div class="text-center mb-2">
-                    <h3 class="fw-bolder">Games</h3>
-                </div>
-            </div>
-        </section> -->
-        <!-- Features section-->
-        <section class="py-5 border-bottom" id="features">
-            <div class="container px-5 my-2">
-                <div class="row gx-5">
-                    <div class="mx-auto col-lg-4 mb-5 mb-lg-0">
-                        <div class="d-flex justify-content-centera align-items-center">
-                            <div class="feature text-white rounded-3 mb-3">
-                                <img src="./img/BubblesAdventureLogo.png">
-                            </div>
-                            <h2 class="h4 fw-bolder mx-2">Bubbles Adventure</h2>
-                        </div>
-                        <p>Get ready for action with bubbles! Explore different worlds, weapons and boosts to defeat all them!</p>
-                        <a class="text-decoration-none" href="https://play.google.com/store/apps/details?id=com.bubblesadventure" target="blank">
-                            Play Now
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </div>
-                    <!-- <div class="col-lg-4 mb-5 mb-lg-0">
-                        <div class="feature bg-primary bg-gradient text-white rounded-3 mb-3"><i class="bi bi-building"></i></div>
-                        <h2 class="h4 fw-bolder">Featured title</h2>
-                        <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with another sentence and probably just keep going until we run out of words.</p>
-                        <a class="text-decoration-none" href="#!">
-                            Call to action
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </div>
-                    <div class="col-lg-4">
-                        <div class="feature bg-primary bg-gradient text-white rounded-3 mb-3"><i class="bi bi-toggles2"></i></div>
-                        <h2 class="h4 fw-bolder">Featured title</h2>
-                        <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with another sentence and probably just keep going until we run out of words.</p>
-                        <a class="text-decoration-none" href="#!">
-                            Call to action
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </div> -->
-                </div>
-            </div>
-        </section>
-        <!-- Footer-->
-        <!-- <footer class="py-5 bg-dark">
-            <div class="container px-5"><p class="m-0 text-center text-white">Arapuca Games</p></div>
-        </footer> -->
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    </body>
+          </div>
+          <p>Corra pela floresta e estoure as bolhas antes que elas acertem você. Escolha seu personagem, troque de arma e encare o chefe no final.</p>
+          <dl class="dados">
+            <div><dt>Plataforma</dt><dd>Android</dd></div>
+            <div><dt>Situação</dt><dd>Em desenvolvimento</dd></div>
+          </dl>
+          <span class="em-breve">Em breve</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="centro">
+      <div>
+        <h2 class="titulo">Sobre o estúdio</h2>
+        <p>A Arapuca Games é um estúdio brasileiro que cria jogos simples e divertidos para celular.</p>
+        <p>O nome vem da arapuca, a armadilha de gravetos bem conhecida no interior do Brasil. A nossa só prende quem diz “vou jogar só mais uma”.</p>
+      </div>
+      <div class="marca"><img src="/img/logo.webp" width="900" height="240" loading="lazy" alt="Logo da Arapuca Games: uma arapuca de madeira ao lado do nome"></div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="centro">
+      <h2 class="titulo">Fale com a gente</h2>
+      <p>Encontrou um erro, tem uma ideia ou quer propor uma parceria? Escreva para nós.</p>
+      <a class="email" href="mailto:arapucagames@gmail.com">arapucagames@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="centro">
+    <span>© 2026 Arapuca Games</span>
+    <nav aria-label="Rodapé">
+      <a href="https://play.google.com/store/apps/dev?id=5248732685453332304">Play Store</a>
+      <a href="/privacidade/">Política de privacidade</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+// Tells the Play Store where the visit came from: arapucagames.com.br/?de=tiktok
+(function () {
+  var de = (new URLSearchParams(location.search).get('de') || 'direto').toLowerCase();
+  if (!/^[a-z0-9_-]{1,30}$/.test(de)) de = 'direto';
+  var origem = '&referrer=' + encodeURIComponent('utm_source=' + de + '&utm_medium=site');
+  document.querySelectorAll('[data-play]').forEach(function (a) { a.href += origem; });
+})();
+</script>
+</body>
 </html>
