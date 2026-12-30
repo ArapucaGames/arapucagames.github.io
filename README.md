@@ -6,9 +6,10 @@ HTML e CSS puros, sem etapa de build: o que está na branch `master` é o que va
 
 | Arquivo | Para que serve |
 | --- | --- |
-| `index.html` | Página inicial. Um comentário no HTML mostra como copiar o bloco de um jogo. |
+| `index.html` | Página inicial. Um comentário no HTML mostra como copiar o bloco de um jogo. Os ícones do topo vêm sozinhos dessa lista. |
 | `estilo.css` | Cores, fontes e layout |
-| `privacidade/` | Política de privacidade, em português e inglês |
+| `privacidade/` | Política de privacidade do Quebra Tijolos, em português e inglês. A Play Store usa este endereço: não mudar. |
+| `privacidade/the-last-contract/` | Política de privacidade do O Último Contrato, em português e inglês |
 | `404.html` | Página de endereço não encontrado |
 | `app-ads.txt` | Autorização de anúncios do AdMob e parceiros. Não apagar. |
 | `CNAME` | Domínio do site. Não apagar. |

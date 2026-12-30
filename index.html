@@ -36,22 +36,13 @@
 
 <main>
 
+  <!-- Os ícones do topo são montados pelo script no fim da página, a partir da lista "Nossos jogos".
+       Ao adicionar um jogo na lista, ele aparece aqui sozinho. -->
   <div class="abertura">
     <div class="centro">
-      <div>
-        <h1>Jogos para celular, feitos no Brasil</h1>
-        <p>Fáceis de começar, bons para uma pausa e gostosos de voltar no dia seguinte.</p>
-        <div class="acoes">
-          <a class="botao" data-play href="https://play.google.com/store/apps/details?id=com.arapucagames.bricksbreakerballbuster">Baixar Quebra Tijolos</a>
-          <a class="ligacao" href="#jogos">Conhecer os jogos</a>
-        </div>
-      </div>
-      <div class="faixas" aria-hidden="true">
-        <img src="/img/fogo.webp" width="560" height="1092" alt="">
-        <img src="/img/mar.webp" width="560" height="1092" alt="">
-        <img src="/img/cristal.webp" width="560" height="1092" alt="">
-        <img src="/img/galaxia.webp" width="560" height="1092" alt="">
-      </div>
+      <h1>Jogos para celular, feitos no Brasil</h1>
+      <p>Toque em um jogo para conhecer.</p>
+      <ul class="icones"></ul>
     </div>
   </div>
 
@@ -100,6 +91,43 @@
         </li>
       </ul>
       <!-- FIM DO JOGO -->
+
+      <!-- Jogo ainda não lançado: sem botão, com o aviso "Em breve".
+           No lançamento, troque a "Situação" por Preço e o aviso por este botão:
+           <a class="botao" data-play href="https://play.google.com/store/apps/details?id=com.arapucagames.thelastcontract">Baixar na Play Store</a> -->
+      <article class="jogo">
+        <img class="capa" src="/img/contrato.webp" width="960" height="720" loading="lazy" alt="O Último Contrato: um homem de terno aponta a arma para um minotauro gigante em uma floresta à noite">
+        <div>
+          <div class="nome">
+            <img src="/img/contrato-icone.webp" width="256" height="256" loading="lazy" alt="">
+            <div>
+              <h3>O Último Contrato</h3>
+              <p>The Last Contract</p>
+            </div>
+          </div>
+          <p>Jhon Vane acordou séculos antes de nascer. Para voltar para casa, precisa correr, atirar e vencer os cinco nomes de uma lista. Ação e plataforma em pixel art.</p>
+          <dl class="dados">
+            <div><dt>Plataforma</dt><dd>Android</dd></div>
+            <div><dt>Situação</dt><dd>Perto do lançamento</dd></div>
+          </dl>
+          <span class="em-breve">Em breve</span>
+        </div>
+      </article>
+
+      <ul class="recursos">
+        <li>
+          <img src="/img/contrato-mundos.webp" width="560" height="560" loading="lazy" alt="Fase do Reino, com plataformas e moedas">
+          <div><h4>15 fases em 5 mundos</h4><p>Floresta, Reino, Mina, Cemitério e Castelo, com até três estrelas por fase.</p></div>
+        </li>
+        <li>
+          <img src="/img/contrato-chefes.webp" width="560" height="560" loading="lazy" alt="Golem de Pedra, o chefe da Mina">
+          <div><h4>5 chefes</h4><p>Cada um guarda um amuleto com um poder diferente, como o pulo duplo.</p></div>
+        </li>
+        <li>
+          <img src="/img/contrato-armadilhas.webp" width="560" height="560" loading="lazy" alt="Bola de espinhos presa a uma corrente no Castelo">
+          <div><h4>Armadilhas no caminho</h4><p>Atravesse o perigo com a investida e mire em todas as direções.</p></div>
+        </li>
+      </ul>
 
       <!-- Jogo ainda não lançado: sem botão, com o aviso "Em breve". -->
       <article class="jogo">
@@ -150,12 +178,24 @@
     <span>© 2026 Arapuca Games</span>
     <nav aria-label="Rodapé">
       <a href="https://play.google.com/store/apps/dev?id=5248732685453332304">Play Store</a>
-      <a href="/privacidade/">Política de privacidade</a>
+      <a href="/privacidade/">Privacidade: Quebra Tijolos</a>
+      <a href="/privacidade/the-last-contract/">Privacidade: O Último Contrato</a>
     </nav>
   </div>
 </footer>
 
 <script>
+// Opening: one icon for each game of the list below, linked to it
+document.querySelectorAll('.jogo').forEach(function (jogo, n) {
+  var item = document.createElement('li'), a = document.createElement('a'), icone = jogo.querySelector('.nome img').cloneNode();
+  jogo.id = jogo.id || 'jogo-' + (n + 1);
+  icone.loading = 'eager';
+  a.href = '#' + jogo.id;
+  a.append(icone, jogo.querySelector('h3').textContent);
+  item.append(a);
+  document.querySelector('.icones').append(item);
+});
+
 // Tells the Play Store where the visit came from: arapucagames.com.br/?de=tiktok
 (function () {
   var de = (new URLSearchParams(location.search).get('de') || 'direto').toLowerCase();
